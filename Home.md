@@ -7,4 +7,4 @@ Features:
    * A sheet is created "MissingDescriptions" for objects (tables and/or columns) that are missing description extended properties.
       * Each row, when a description is written, also generates a SQL statement that can be used to generate the extended property on the database
    * A sheet is created "DbObjects" which describes parameter information for the database's stored procedures and functions.
-   * Feature to exclude specific tables from the data dictionary.  This could be for reasons such as, they are temporary tables, development specific tables, or tables that (somehow) made it into production that shouldn't have *gasp*
+   * Feature to exclude specific tables from the data dictionary.  This could be for reasons such as, they are temporary tables, development specific tables, or tables that (somehow) made it into production that shouldn't have ***gasp***
